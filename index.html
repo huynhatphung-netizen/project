@@ -3,50 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trang Web Mẫu Tuần 3 - Khóa học HTML5</title>
+    <title>David Phung | Trang cá nhân mẫu Tuần 3</title>
+    
+    <!-- Tách CSS ra ngoài hoặc chuẩn bị sẵn link style (chuẩn chuyên nghiệp) -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Nguyễn Văn A - Trang Cá Nhân Mẫu</h1>
-        <nav>
+    <!-- Khối Header: Rõ ràng, gọn gàng -->
+    <header class="site-header">
+        <div class="logo">
+            <h1>David Phung</h1>
+        </div>
+        <nav class="main-navigation" aria-label="Menu chính">
             <ul>
-                <li><a href="#about">Giới Thiệu</a></li>
-                <li><a href="#interests">Sở Thích</a></li>
-                <li><a href="#kickstarter">Dự Án Yêu Thích</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#interests">Sở thích</a></li>
+                <li><a href="#kickstarter">Dự án yêu thích</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <!-- Khối Nội dung chính -->
+    <main class="container">
 
-        <section id="about">
-            <h2>Giới Thiệu Bản Thân</h2>
-            <p>Xin chào! Tôi là một học viên đang tham gia khóa học <strong>Introduction to HTML5</strong>. Trang web này được tạo ra để thực hành các kiến thức đã học trong Tuần 3, bao gồm cấu trúc trang bằng thẻ ngữ nghĩa và tối ưu hóa khả năng tiếp cận (accessibility).</p>
-            
-            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400" alt="Hình ảnh minh họa góc làm việc với máy tính công nghệ" width="400">
+        <!-- Section: Giới thiệu -->
+        <section id="about" class="section-padding">
+            <h2>Giới thiệu bản thân</h2>
+            <div class="bio-content">
+                <p>Xin chào! Tôi là một học viên đang tham gia khóa học <strong>Introduction to HTML5</strong>. Trang web này được tạo ra để thực hành các kiến thức đã học trong Tuần 3, bao gồm cấu trúc trang bằng thẻ ngữ nghĩa và tối ưu hóa khả năng tiếp cận (accessibility).</p>
+                
+                <!-- Bỏ thuộc tính width cứng trong HTML, thêm loading="lazy" để tối ưu tốc độ -->
+                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400" 
+                     alt="Góc làm việc hiện đại với máy tính và thiết bị công nghệ" 
+                     loading="lazy"
+                     class="profile-img">
+            </div>
         </section>
 
-        <section id="interests">
-            <h2>Sở Thích Của Tôi</h2>
-            <p>Dưới đây là một số điều tôi thích làm trong thời gian rảnh rỗi:</p>
-            <ul>
-                <li>Lập trình web và khám phá công nghệ mới.</li>
-                <li>Đọc sách về phát triển bản thân.</li>
-                <li>Chụp ảnh phong cảnh thiên nhiên.</li>
+        <!-- Section: Sở thích -->
+        <section id="interests" class="section-padding">
+            <h2>Sở thích cá nhân</h2>
+            <p>Dưới đây là một số điều tôi thường làm trong thời gian rảnh rỗi:</p>
+            <ul class="styled-list">
+                <li>Lập trình web và khám phá công nghệ mới</li>
+                <li>Đọc sách về phát triển bản thân</li>
+                <li>Chụp ảnh phong cảnh thiên nhiên</li>
             </ul>
         </section>
 
-        <section id="kickstarter">
-            <h2>Dự Án Tôi Đang Theo Dõi</h2>
+        <!-- Section: Dự án -->
+        <section id="kickstarter" class="section-padding">
+            <h2>Dự án đang theo dõi</h2>
             <p>Trong bài tập tuần này, chúng tôi được yêu cầu tìm hiểu một dự án thú vị. Tôi rất ấn tượng với các dự án sáng tạo trên nền tảng gọi vốn.</p>
-            <p>Bạn có thể ghé thăm <a href="https://www.kickstarter.com" target="_blank">Trang chủ Kickstarter</a> để xem thêm các ý tưởng độc đáo.</p>
+            <!-- Thêm rel="noopener" khi dùng target="_blank" để bảo mật (chuẩn Dev thực tế) -->
+            <p>Bạn có thể ghé thăm <a href="https://www.kickstarter.com" target="_blank" rel="noopener">Trang chủ Kickstarter</a> để xem thêm các ý tưởng độc đáo.</p>
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Nguyễn Văn A. Được xây dựng phục vụ cho khóa học WD4E.</p>
+    <!-- Khối Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 David Phung. Bản quyền thuộc về khóa học WD4E.</p>
     </footer>
 
 </body>
